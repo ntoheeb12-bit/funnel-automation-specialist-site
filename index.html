@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Toheeb Alade Nurudeen builds sales funnels, CRM systems and AI automation that help coaches, consultants, agencies and local service businesses turn more enquiries into clients.">
+<link rel="icon" href="data:,">
+<title>Toheeb Alade Nurudeen | Sales Funnel and AI Automation Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light dark;
+  --navy:#0a1f44; --navy2:#0d2a5c; --blue:#1457d9; --blue-soft:#e8effc;
+  --orange:#f26419; --orange-dark:#d14e0a;
+  --bg:#ffffff; --surface:#f4f7fd; --surface2:#eef3fc;
+  --ink:#101c33; --muted:#4a5a75; --line:#d9e2f2;
+  --card:#ffffff; --radius:18px;
+  --shadow:0 18px 45px rgba(10,31,68,.12);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#07142e; --surface:#0a1f44; --surface2:#0d2a5c;
+    --ink:#f2f6ff; --muted:#b9c8e4; --line:#24407a;
+    --card:#0b2350; --blue-soft:#122f68; --shadow:0 18px 45px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important; animation:none!important}}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size:17px; line-height:1.6;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 76px);
+}
+@media(min-width:860px){body{padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))}}
+h1,h2,h3{font-family:Archivo, system-ui, sans-serif; line-height:1.08; letter-spacing:-.02em; margin:0}
+p{margin:0}
+a{color:var(--blue)}
+@media (prefers-color-scheme: dark){a{color:#8fb4ff}}
+:focus-visible{outline:3px solid var(--orange); outline-offset:3px; border-radius:6px}
+.wrap{max-width:1140px; margin:0 auto; padding:0 20px}
+@media(min-width:860px){.wrap{padding:0 32px}}
+
+/* Nav */
+.nav{position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+.nav-in{display:flex; align-items:center; gap:16px; min-height:64px}
+.brand{display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--ink); margin-right:auto; min-height:44px}
+.brand-mark{width:46px;height:40px;border-radius:11px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Archivo,sans-serif;font-weight:900;font-size:14px;letter-spacing:.02em;flex:none;white-space:nowrap;line-height:1}
+.brand-mark span{color:var(--orange)}
+.brand b{font-family:Archivo,sans-serif;font-size:15.5px;line-height:1.15;display:block}
+.brand small{color:var(--muted);font-size:12.5px;line-height:1.2;display:block}
+.nav-links{display:none; gap:4px}
+.nav-links a{color:var(--ink); text-decoration:none; font-weight:600; font-size:15px; padding:10px 12px; border-radius:10px; min-height:44px; display:inline-flex; align-items:center}
+.nav-links a:hover{background:var(--surface2)}
+@media(min-width:960px){.nav-links{display:flex}}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:13px;font-family:Archivo,sans-serif;font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .15s ease, background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-dark)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--blue)}
+.btn-small{min-height:44px;padding:9px 18px;font-size:15px}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-outline-white{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.cta-row .btn{flex:1 1 220px}
+@media(min-width:640px){.cta-row .btn{flex:0 1 auto}}
+
+/* Hero */
+.hero{background:linear-gradient(160deg, var(--surface) 0%, var(--bg) 72%); border-bottom:1px solid var(--line); overflow:hidden}
+.hero-grid{display:grid; gap:40px; padding:44px 20px 52px} .hero-grid>*{min-width:0} .nav .btn{flex:none} @media(max-width:640px){.nav .btn{display:none}}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.12fr .88fr; align-items:center; padding:72px 32px 80px}}
+.eyebrow{max-width:100%;display:inline-flex;align-items:center;gap:9px;font-family:Archivo,sans-serif;font-weight:800;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);background:var(--blue-soft);padding:8px 14px;border-radius:999px;margin-bottom:20px}
+@media (prefers-color-scheme: dark){.eyebrow{color:#a9c6ff}}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:none}
+h1{font-size:clamp(34px,7.2vw,58px);font-weight:900}
+h1 .hl{color:var(--blue)}
+@media (prefers-color-scheme: dark){h1 .hl{color:#7aa7ff}}
+h1 .hl2{color:var(--orange)}
+.lede{font-size:19px;color:var(--muted);margin:22px 0 14px;max-width:38em}
+.lede2{color:var(--muted);max-width:38em;margin-bottom:28px}
+.avail{display:flex;align-items:center;gap:10px;margin-top:22px;font-weight:600;font-size:15.5px}
+.avail .dot{width:10px;height:10px;border-radius:50%;background:#1da851;flex:none;box-shadow:0 0 0 4px rgba(29,168,81,.18)}
+.avail span{color:var(--muted);font-weight:400}
+
+/* System diagram */
+.system{background:var(--navy);color:#fff;border-radius:22px;padding:26px 24px;box-shadow:var(--shadow)}
+.system h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#9db9ee;margin-bottom:20px}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.flow li{display:flex;gap:14px;position:relative;padding-bottom:20px}
+.flow li:last-child{padding-bottom:0}
+.flow li::before{content:"";position:absolute;left:17px;top:40px;bottom:2px;width:2px;background:linear-gradient(#2c4f96,#f26419)}
+.flow li:last-child::before{display:none}
+.flow .n{width:36px;height:36px;border-radius:11px;background:#123068;border:1px solid #2c4f96;display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:800;font-size:14px;flex:none;z-index:1}
+.flow li:last-child .n{background:var(--orange);border-color:var(--orange)}
+.flow b{font-family:Archivo,sans-serif;font-size:16.5px;display:block;line-height:1.3}
+.flow span{color:#b9c8e4;font-size:14.5px;line-height:1.45;display:block}
+.system-note{margin-top:20px;padding-top:18px;border-top:1px solid #24407a;color:#d7e3fa;font-size:15px}
+
+/* Proof strip */
+.proof{border-bottom:1px solid var(--line)}
+.proof-grid{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:700px){.proof-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.proof-grid{grid-template-columns:repeat(4,1fr)}}
+.proof-item{padding:22px 4px;border-bottom:1px solid var(--line);display:flex;gap:13px;align-items:flex-start}
+@media(min-width:700px){.proof-item{padding:24px 20px 24px 0}}
+.proof-item svg{flex:none;margin-top:3px;color:var(--orange)}
+.proof-item b{font-family:Archivo,sans-serif;font-size:16px;line-height:1.35;display:block}
+.proof-item span{color:var(--muted);font-size:14.5px;line-height:1.45;display:block}
+
+/* Sections */
+section{padding:56px 0}
+@media(min-width:860px){section{padding:80px 0}}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-tag{font-family:Archivo,sans-serif;font-weight:800;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--orange);margin-bottom:12px}
+h2.title{font-size:clamp(28px,5vw,42px);font-weight:900}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:18px}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Quotes */
+.quotes{display:grid;gap:16px}
+@media(min-width:860px){.quotes{grid-template-columns:repeat(3,1fr)}}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:16px}
+.stars{color:var(--orange);letter-spacing:3px;font-size:15px}
+.quote blockquote{margin:0;font-size:17.5px;line-height:1.55;font-weight:600}
+.quote figcaption{margin-top:auto;color:var(--muted);font-size:14.5px}
+.quote figcaption b{color:var(--ink);display:block;font-size:15px}
+
+/* Problem */
+.problem-grid{display:grid;gap:16px}
+@media(min-width:700px){.problem-grid{grid-template-columns:1fr 1fr}}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.pain .ic{width:46px;height:46px;border-radius:13px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;margin-bottom:16px}
+@media (prefers-color-scheme: dark){.pain .ic{color:#a9c6ff}}
+.pain h3{font-size:19px;font-weight:800;margin-bottom:8px}
+.pain p{color:var(--muted)}
+.problem-close{margin-top:26px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.problem-close p{font-family:Archivo,sans-serif;font-weight:800;font-size:21px;max-width:26em;line-height:1.35}
+
+/* Services */
+.services{display:grid;gap:16px}
+@media(min-width:860px){.services{grid-template-columns:1fr 1fr} .service:last-child{grid-column:span 2}}
+.service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.service-top{display:flex;align-items:flex-start;gap:16px;margin-bottom:12px}
+.service .num{font-family:Archivo,sans-serif;font-weight:900;font-size:15px;color:#fff;background:var(--blue);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
+.service h3{font-size:21px;font-weight:800;padding-top:6px}
+.service>p{color:var(--muted);margin-bottom:16px}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{background:var(--surface2);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:600}
+.supporting{margin-top:16px;border:1.5px dashed var(--line);border-radius:var(--radius);padding:24px 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--bg)}
+.supporting p{max-width:44em;color:var(--muted)}
+.supporting b{color:var(--ink);font-family:Archivo,sans-serif}
+.text-link{display:inline-flex;align-items:center;gap:7px;font-weight:700;text-decoration:none;min-height:44px;padding:6px 2px}
+.text-link:hover{text-decoration:underline}
+
+/* Who */
+.who-grid{display:grid;gap:14px}
+@media(min-width:700px){.who-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.who-grid{grid-template-columns:repeat(4,1fr)}}
+.who{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.who:nth-child(2){background:var(--blue)}
+.who:nth-child(3){background:var(--navy2)}
+.who:nth-child(4){background:var(--orange)}
+.who h3{font-size:20px;font-weight:800}
+.who p{color:rgba(255,255,255,.85);font-size:15px;line-height:1.5}
+
+/* Process */
+.steps{display:grid;gap:0;counter-reset:step}
+@media(min-width:960px){.steps{grid-template-columns:repeat(5,1fr);gap:16px}}
+.step{padding:22px 0 22px 62px;position:relative;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+@media(min-width:960px){.step{padding:26px 22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}}
+.step::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:20px;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;font-family:Archivo,sans-serif;font-weight:900;display:grid;place-items:center;font-size:17px}
+@media(min-width:960px){.step::before{position:static;margin-bottom:16px}}
+.step h3{font-size:18px;font-weight:800;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15.5px}
+.process-note{margin-top:28px;font-family:Archivo,sans-serif;font-weight:800;font-size:20px;text-align:center}
+.process-note span{color:var(--orange)}
+
+/* Work */
+.work-grid{display:grid;gap:16px}
+@media(min-width:860px){.work-grid{grid-template-columns:1fr 1fr}}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:10px}
+.work .kind{font-family:Archivo,sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.work h3{font-size:21px;font-weight:800}
+.work p{color:var(--muted)}
+.work .text-link{margin-top:auto}
+.work.live{border-color:var(--orange);border-width:1.5px}
+
+/* Pricing */
+.price-grid{display:grid;gap:16px}
+@media(min-width:700px){.price-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.price-grid{grid-template-columns:repeat(3,1fr)}}
+.price{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:8px}
+.price.featured{background:var(--navy);color:#fff;border-color:var(--navy)}
+.price h3{font-size:18px;font-weight:800;min-height:2.2em}
+.price .from{color:var(--muted);font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.price.featured .from{color:#9db9ee}
+.price .amount{font-family:Archivo,sans-serif;font-weight:900;font-size:42px;line-height:1;color:var(--blue)}
+@media (prefers-color-scheme: dark){.price .amount{color:#7aa7ff}}
+.price.featured .amount{color:#fff}
+.price p{color:var(--muted);font-size:15px}
+.price.featured p{color:#c6d6f5}
+.price .btn{margin-top:auto}
+.pricing-notes{margin-top:26px;display:grid;gap:14px;color:var(--muted)}
+@media(min-width:860px){.pricing-notes{grid-template-columns:1fr 1fr}}
+.pricing-notes div{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.pricing-notes b{color:var(--ink);font-family:Archivo,sans-serif;display:block;margin-bottom:6px}
+
+/* About */
+.about-grid{display:grid;gap:36px}
+@media(min-width:960px){.about-grid{grid-template-columns:1.05fr .95fr;align-items:start}}
+.about-grid .body p{color:var(--muted);margin-bottom:16px;font-size:18px}
+.about-grid .body p b{color:var(--ink)}
+.principles{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.principles li{display:flex;gap:13px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-weight:600}
+.principles svg{flex:none;color:var(--orange);margin-top:2px}
+
+/* Contact prep */
+.prep{display:grid;gap:16px}
+@media(min-width:860px){.prep{grid-template-columns:1fr 1fr}}
+.prep-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.prep-card h3{font-size:20px;font-weight:800;margin-bottom:16px}
+.prep-card ul,.prep-card ol{margin:0;padding-left:20px;color:var(--muted);display:grid;gap:9px}
+.prep-card li::marker{color:var(--orange);font-weight:700}
+.contact-line{margin-top:22px;color:var(--muted)}
+.contact-line a{font-weight:700}
+
+/* Final CTA */
+.final{background:linear-gradient(150deg,var(--navy) 0%,var(--navy2) 60%,#123a85 100%);color:#fff;border-radius:26px;padding:44px 26px;text-align:center}
+@media(min-width:860px){.final{padding:68px 48px}}
+.final h2{font-size:clamp(28px,5vw,44px);font-weight:900;max-width:20em;margin:0 auto}
+.final p{color:#c6d6f5;font-size:18px;max-width:36em;margin:18px auto 30px}
+.final .cta-row{justify-content:center}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:48px 0 40px;background:var(--surface)}
+.foot-grid{display:grid;gap:32px}
+@media(min-width:860px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h3{font-size:16px;font-weight:800;margin-bottom:14px}
+footer p{color:var(--muted);max-width:30em}
+.foot-links{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.foot-links a{color:var(--ink);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:40px;padding:6px 0}
+.foot-links a:hover{color:var(--blue);text-decoration:underline}
+.foot-base{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* Mobile sticky CTA */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.sticky-cta .btn{flex:1;min-height:50px;padding:10px 8px;font-size:13.5px;line-height:1.25;text-align:center}
+@media(min-width:860px){.sticky-cta{display:none}}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:12px 18px;z-index:100;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Toheeb Alade Nurudeen, home">
+      <span class="brand-mark" aria-hidden="true">T<span>A</span>N</span>
+      <span><b>Toheeb Alade Nurudeen</b><small>Founder, TAN Media</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#services">Services</a>
+      <a href="#work">Selected Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><i aria-hidden="true"></i>Sales Funnel and AI Automation Specialist</p>
+      <h1>Turn More Enquiries Into <span class="hl">Clients</span>. Stop Losing Opportunities in the <span class="hl2">Follow-Up</span>.</h1>
+      <p class="lede">I build sales funnels, CRM systems and automated workflows that help coaches, consultants, agencies and local service businesses respond faster, follow up consistently and move prospects towards becoming paying clients.</p>
+      <p class="lede2">From the first enquiry to the booked appointment, I connect the systems that keep your sales process moving, so it does not depend on someone remembering everything manually.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+        <a class="btn btn-ghost" href="https://wa.me/2349132458669" target="_blank" rel="noopener">Message Me on WhatsApp</a>
+      </div>
+      <p class="avail"><span class="dot" aria-hidden="true"></span>Toheeb Alade Nurudeen (TAN), Founder, TAN Media. <span>Available for projects.</span></p>
+    </div>
+    <div class="system" aria-label="How a lead-to-client system works">
+      <h2>One lead-to-client system</h2>
+      <ol class="flow">
+        <li><span class="n">1</span><span><b>Enquiry comes in</b><span>Form, landing page, chat or missed call, captured in one place.</span></span></li>
+        <li><span class="n">2</span><span><b>Instant response</b><span>The prospect hears back in moments, not hours or days.</span></span></li>
+        <li><span class="n">3</span><span><b>CRM pipeline</b><span>Every lead organised, assigned and tracked by stage.</span></span></li>
+        <li><span class="n">4</span><span><b>Automated follow-up</b><span>Email, SMS and reminders run consistently, every time.</span></span></li>
+        <li><span class="n">5</span><span><b>Booked appointment</b><span>The prospect lands on your calendar, ready to talk.</span></span></li>
+      </ol>
+      <p class="system-note">I start with your process, not a software subscription.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROOF STRIP -->
+<div class="proof">
+  <div class="wrap proof-grid">
+    <div class="proof-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+      <span><b>5 completed Upwork engagements</b><span>Rated 5.0 out of 5.0 by clients.</span></span>
+    </div>
+    <div class="proof-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      <span><b>GoHighLevel builds</b><span>Funnel, CRM and automation builds for coaches and agencies.</span></span>
+    </div>
+    <div class="proof-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M8.5 7.5l7 9M15 6H9"/></svg>
+      <span><b>4 importable n8n AI workflows</b><span>Published openly on GitHub for anyone to inspect.</span></span>
+    </div>
+    <div class="proof-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
+      <span><b>Live WhatsApp ordering system</b><span>Built and deployed for a Nigerian food brand.</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- CLIENT WORDS -->
+<section aria-labelledby="quotes-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">Client words</p>
+      <h2 class="title" id="quotes-title">What clients say on Upwork</h2>
+    </div>
+    <div class="quotes">
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;He set up our GoHighLevel funnel and automations smoothly and delivered quickly. Everything works well, and communication was clear throughout.&rdquo;</blockquote>
+        <figcaption><b>GoHighLevel client</b>Upwork</figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;Excellent work on our sales funnel. Toheeb delivered beyond expectations, increasing our conversions significantly.&rdquo;</blockquote>
+        <figcaption><b>Course creator client</b>Upwork</figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;Toheeb crafted an OUTSTANDING email sequence for my business opportunity list.&rdquo;</blockquote>
+        <figcaption><b>Email marketing client</b>Upwork</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="alt" aria-labelledby="problem-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">The problem</p>
+      <h2 class="title" id="problem-title">Every Lead That Goes Cold Is Revenue You Already Paid For.</h2>
+      <p>Most service businesses do not have a lead problem. They have a follow-up problem. The ads work, the enquiries come in, then the process quietly falls apart between the form, the inbox and whoever was supposed to follow up that day.</p>
+    </div>
+    <div class="problem-grid">
+      <article class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Slow lead response</h3>
+        <p>A new enquiry sits for hours or days, and the prospect contacts a competitor first.</p>
+      </article>
+      <article class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3>Manual follow-up</h3>
+        <p>Reminders and status updates depend on memory, every single time.</p>
+      </article>
+      <article class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+        <h3>Disconnected systems</h3>
+        <p>Form, calendar, CRM, email and spreadsheets do not talk to each other.</p>
+      </article>
+      <article class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18l-7 8v5l-4 2v-7z"/></svg></div>
+        <h3>Leads falling through the cracks</h3>
+        <p>Promising prospects get forgotten or contacted too late.</p>
+      </article>
+    </div>
+    <div class="problem-close">
+      <p>I connect these pieces into one lead-to-client system.</p>
+      <a class="btn btn-primary" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">What I build</p>
+      <h2 class="title" id="services-title">Five services. One goal: more of your enquiries become clients.</h2>
+      <p>Each build starts from the problem in your process, then the tools are chosen to fit. Not the other way round.</p>
+    </div>
+    <div class="services">
+      <article class="service">
+        <div class="service-top"><span class="num">1</span><h3>Lead Capture and CRM Systems</h3></div>
+        <p>Every enquiry lands in one organised place, assigned to the right person and tracked until it becomes a client or closes.</p>
+        <ul class="tags"><li>GoHighLevel configuration</li><li>Pipelines</li><li>Contact organisation</li><li>Lead assignment</li><li>Calendar and form integration</li></ul>
+      </article>
+      <article class="service">
+        <div class="service-top"><span class="num">2</span><h3>Sales Funnels and Landing Pages</h3></div>
+        <p>Pages built around one clear next step, so visitors know exactly what to do and why it is worth doing now.</p>
+        <ul class="tags"><li>Funnel strategy</li><li>Landing page design and copy</li><li>Lead capture</li><li>Application and booking funnels</li><li>Thank-you pages</li></ul>
+      </article>
+      <article class="service">
+        <div class="service-top"><span class="num">3</span><h3>Booking and Follow-Up Systems</h3></div>
+        <p>No enquiry waits on someone remembering. Responses, reminders and re-engagement run on their own, in your voice.</p>
+        <ul class="tags"><li>Instant lead notifications</li><li>Email and SMS follow-up</li><li>Appointment reminders</li><li>Missed-call follow-up</li><li>Re-engagement</li></ul>
+      </article>
+      <article class="service">
+        <div class="service-top"><span class="num">4</span><h3>AI Lead Qualification</h3></div>
+        <p>AI assistants that answer, qualify and route enquiries before they reach you, so your time goes to serious prospects.</p>
+        <ul class="tags"><li>AI enquiry assistants</li><li>Qualification workflows</li><li>Chatbots</li><li>Support assistants</li><li>AI workflow integration</li></ul>
+      </article>
+      <article class="service">
+        <div class="service-top"><span class="num">5</span><h3>Business Workflow Automation</h3></div>
+        <p>The repetitive work between your tools, handled automatically: data moved, people notified, clients onboarded.</p>
+        <ul class="tags"><li>n8n, Make and Zapier integrations</li><li>Form-to-CRM workflows</li><li>Notifications</li><li>Data sync</li><li>Client onboarding</li></ul>
+      </article>
+    </div>
+    <div class="supporting">
+      <p><b>Supporting service:</b> business websites and landing pages, built as the front door to the system above. Full website services live on the TAN Media general site.</p>
+      <a class="text-link" href="https://tanmediahq.netlify.app/" target="_blank" rel="noopener">Visit the TAN Media general site
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="cta-row" style="margin-top:32px">
+      <a class="btn btn-primary" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+      <a class="btn btn-ghost" href="https://wa.me/2349132458669" target="_blank" rel="noopener">Message Me on WhatsApp</a>
+    </div>
+    <p style="margin-top:18px;color:var(--muted)">Not sure what you need? Describe the problem in your own words. You do not need to know the technical solution.</p>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="alt" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">Who I work with</p>
+      <h2 class="title" id="who-title">Businesses that live on enquiries, consultations and appointments</h2>
+    </div>
+    <div class="who-grid">
+      <article class="who"><h3>Coaches and consultants</h3><p>Application funnels, booking systems and follow-up that fills your calendar without chasing.</p></article>
+      <article class="who"><h3>Agencies</h3><p>CRM and automation builds you can offer clients, delivered under your process.</p></article>
+      <article class="who"><h3>Professional service businesses</h3><p>Enquiry handling that responds fast and keeps every prospect visible.</p></article>
+      <article class="who"><h3>Local service businesses</h3><p>Missed-call follow-up, reminders and re-engagement for businesses that depend on bookings.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">How I work</p>
+      <h2 class="title" id="process-title">Process first. Tools second.</h2>
+    </div>
+    <div class="steps">
+      <article class="step"><h3>Understand</h3><p>How enquiries move through your business today, and where they stall.</p></article>
+      <article class="step"><h3>Identify</h3><p>The leaks worth fixing first, in order of impact.</p></article>
+      <article class="step"><h3>Design</h3><p>The system on paper before anything is built: pages, pipeline, messages.</p></article>
+      <article class="step"><h3>Build</h3><p>Funnel, CRM and automations configured and connected.</p></article>
+      <article class="step"><h3>Test and hand over</h3><p>Tested end to end, with a walkthrough so you are never left guessing.</p></article>
+    </div>
+    <p class="process-note">I start with your process, <span>not a software subscription.</span></p>
+  </div>
+</section>
+
+<!-- SELECTED WORK -->
+<section class="alt" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">Selected work</p>
+      <h2 class="title" id="work-title">Systems built, published and live</h2>
+      <p>Client system builds from Upwork engagements, plus open work you can inspect right now. No invented results, just the architecture and what it does.</p>
+    </div>
+    <div class="work-grid">
+      <article class="work">
+        <p class="kind">GoHighLevel system</p>
+        <h3>Full-Funnel Client Acquisition System</h3>
+        <p>Lead capture, pipeline, automated follow-up and booking connected into one flow from first click to scheduled call.</p>
+      </article>
+      <article class="work">
+        <p class="kind">GoHighLevel system</p>
+        <h3>GoHighLevel Lead Capture and Follow-Up System</h3>
+        <p>Forms, instant notifications and email and SMS follow-up so new enquiries are answered and tracked from the first minute.</p>
+      </article>
+      <article class="work">
+        <p class="kind">GoHighLevel system</p>
+        <h3>GoHighLevel Sales Funnel and CRM Automation</h3>
+        <p>Funnel pages wired into CRM pipelines and automations, with contact organisation and stage-based follow-up.</p>
+      </article>
+      <article class="work live">
+        <p class="kind">Open on GitHub</p>
+        <h3>n8n AI Lead Automation System</h3>
+        <p>Four importable n8n AI workflows published on GitHub, covering AI lead qualification, AI lead scoring and auto-assignment, an AI customer-support agent and an AI Telegram content manager.</p>
+        <a class="text-link" href="https://github.com/ntoheeb12-bit/n8n-automation-workflows" target="_blank" rel="noopener">Inspect the workflows on GitHub
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="work live">
+        <p class="kind">Live now</p>
+        <h3>Superstar Shawarma Grill WhatsApp Ordering Page</h3>
+        <p>A live ordering page for a Nigerian food brand that takes customers from menu to a structured WhatsApp order.</p>
+        <a class="text-link" href="https://superstar-shawarma-grill.netlify.app/" target="_blank" rel="noopener">Open the live ordering page
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="work">
+        <p class="kind">General site</p>
+        <h3>TAN Media General Website</h3>
+        <p>The full TAN Media site: websites, ordering pages and the wider service range beyond funnels and automation.</p>
+        <a class="text-link" href="https://tanmediahq.netlify.app/" target="_blank" rel="noopener">Visit tanmediahq.netlify.app
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">Pricing</p>
+      <h2 class="title" id="pricing-title">Clear starting points. Final quote after scope review.</h2>
+      <p>You will know the full price, scope and payment terms in the proposal before any work begins. No surprises after.</p>
+    </div>
+    <div class="price-grid">
+      <article class="price">
+        <h3>Sales funnel and landing pages</h3>
+        <p class="from">Starting from</p><p class="amount">$250</p>
+        <p>Funnel strategy, pages, lead capture and thank-you flow.</p>
+        <a class="btn btn-ghost btn-small" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+      </article>
+      <article class="price">
+        <h3>GoHighLevel CRM buildout</h3>
+        <p class="from">Starting from</p><p class="amount">$400</p>
+        <p>Pipelines, contact organisation, calendars, forms and assignment.</p>
+        <a class="btn btn-ghost btn-small" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+      </article>
+      <article class="price">
+        <h3>Follow-up and booking automation</h3>
+        <p class="from">Starting from</p><p class="amount">$250</p>
+        <p>Instant notifications, email and SMS follow-up, reminders, re-engagement.</p>
+        <a class="btn btn-ghost btn-small" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+      </article>
+      <article class="price">
+        <h3>AI agents and custom integrations</h3>
+        <p class="from">Starting from</p><p class="amount">$500</p>
+        <p>AI qualification assistants, chatbots and n8n, Make or Zapier integrations.</p>
+        <a class="btn btn-ghost btn-small" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+      </article>
+      <article class="price featured">
+        <h3>Complete lead-to-client system</h3>
+        <p class="from">Starting from</p><p class="amount">$1,000</p>
+        <p>Funnel, CRM, follow-up, booking and automation built as one connected system.</p>
+        <a class="btn btn-primary btn-small" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+      </article>
+      <article class="price">
+        <h3>Prefer Upwork?</h3>
+        <p class="from">Work with me there</p><p class="amount">5.0<span style="font-size:22px"> / 5.0</span></p>
+        <p>Review my history and client feedback, and hire through Upwork if that suits you better.</p>
+        <a class="btn btn-ghost btn-small" href="https://www.upwork.com/freelancers/~01f2bf00259e928b1b" target="_blank" rel="noopener">View my Upwork profile</a>
+      </article>
+    </div>
+    <div class="pricing-notes">
+      <div><b>What determines price</b>Scope, pages and workflows, CRM complexity, APIs involved, AI requirements, testing and handover, and ongoing support.</div>
+      <div><b>Before work begins</b>Software subscriptions are separate and identified before implementation. Payment terms are set out in the proposal.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="alt" id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div class="body">
+      <p class="sec-tag">About</p>
+      <h2 class="title" id="about-title" style="margin-bottom:20px">Toheeb Alade Nurudeen (TAN)</h2>
+      <p><b>I start with the workflow, not the tool.</b> Before recommending any platform, I look at how enquiries actually move through your business, where they slow down, and what a practical system needs to do.</p>
+      <p>That means business understanding first, practical implementation second, and clear communication throughout. You deal with me directly, I take personal accountability for the build, and I hand over with a walkthrough so the knowledge stays with you.</p>
+      <p>This specialist site covers sales funnels, CRM and AI automation. It is part of TAN Media, where the wider service range lives.</p>
+      <div class="cta-row" style="margin-top:8px">
+        <a class="btn btn-primary" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+        <a class="btn btn-ghost" href="https://wa.me/2349132458669" target="_blank" rel="noopener">Message Me on WhatsApp</a>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-size:19px;font-weight:800;margin-bottom:16px">How I work, in principle</h3>
+      <ul class="principles">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Business first, tools second</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Clear scope before implementation</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Practical over complex</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Communication throughout</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Systems designed around how your business operates</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT PREP -->
+<section aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">Before we talk</p>
+      <h2 class="title" id="contact-title">What to send, and what happens next</h2>
+    </div>
+    <div class="prep">
+      <article class="prep-card">
+        <h3>What to send</h3>
+        <ul>
+          <li>Your name and business</li>
+          <li>Website or social page</li>
+          <li>Services you offer</li>
+          <li>How enquiries are managed now</li>
+          <li>The problem you want solved</li>
+          <li>Tools already in use</li>
+        </ul>
+      </article>
+      <article class="prep-card">
+        <h3>What happens next</h3>
+        <ol>
+          <li>I review what you send</li>
+          <li>We discuss it on a strategy call or WhatsApp</li>
+          <li>You get a recommendation on what to build first</li>
+          <li>Proposal with scope and pricing before work begins</li>
+        </ol>
+      </article>
+    </div>
+    <p class="contact-line">Prefer email? Write to <a href="mailto:toheeb@tanmediahq.com">toheeb@tanmediahq.com</a>. Prefer Upwork? <a href="https://www.upwork.com/freelancers/~01f2bf00259e928b1b" target="_blank" rel="noopener">Work with me there</a>.</p>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="padding-top:0" aria-labelledby="final-title">
+  <div class="wrap">
+    <div class="final">
+      <h2 id="final-title">Your Next Opportunity Should Not Get Lost in Your Follow-Up Process.</h2>
+      <p>Tell me how enquiries currently move through your business. I will identify where they leak and what to build first.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+        <a class="btn btn-outline-white" href="https://wa.me/2349132458669" target="_blank" rel="noopener">Message Me on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:16px">
+          <span class="brand-mark" aria-hidden="true">T<span>A</span>N</span>
+          <span><b>TAN MEDIA</b><small>Founded by Toheeb Alade Nurudeen (TAN)</small></span>
+        </a>
+        <p>Sales funnels, CRM systems and AI automation for coaches, consultants and service businesses. Part of TAN Media.</p>
+      </div>
+      <nav aria-label="TAN Media">
+        <h3>TAN Media</h3>
+        <ul class="foot-links">
+          <li><a href="https://tanmediahq.netlify.app/" target="_blank" rel="noopener">General site: all services</a></li>
+          <li><a href="#services">Funnel and automation services</a></li>
+          <li><a href="#pricing">Pricing starting points</a></li>
+          <li><a href="mailto:toheeb@tanmediahq.com">toheeb@tanmediahq.com</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Connect">
+        <h3>Connect</h3>
+        <ul class="foot-links">
+          <li><a href="https://www.linkedin.com/in/toheeb-alade-n-/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/ntoheeb12-bit" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.upwork.com/freelancers/~01f2bf00259e928b1b" target="_blank" rel="noopener">Upwork</a></li>
+          <li><a href="https://www.instagram.com/tanmediahq/" target="_blank" rel="noopener">Instagram @tanmediahq</a></li>
+          <li><a href="https://wa.me/2349132458669" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <span>TAN MEDIA. Founded by Toheeb Alade Nurudeen (TAN).</span>
+      <span>Sales funnels, CRM systems and AI automation.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" aria-label="Quick contact">
+  <a class="btn btn-primary" href="https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB" target="_blank" rel="noopener">Book a Strategy Call</a>
+  <a class="btn btn-ghost" href="https://wa.me/2349132458669" target="_blank" rel="noopener">Message Me on WhatsApp</a>
+</div>
+</body>
+</html>
